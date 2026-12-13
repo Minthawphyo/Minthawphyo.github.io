@@ -263,6 +263,7 @@ p.rv,div.rv,figure.rv{display:revert}
 .feature ul{list-style:none;display:grid;gap:8px}
 .feature li{padding-left:20px;position:relative;font-size:var(--fs-body)}
 .feature li::before{content:"";position:absolute;left:2px;top:.66em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.feature .office{display:block;width:100%;height:auto;border-radius:12px;background:#4f8587}
 .agent .node rect{fill:#fff;stroke:var(--line);stroke-width:1.5}
 .agent .node text{font:600 12px var(--body);fill:var(--ink)}
 .agent .node.hl rect{fill:var(--accent-soft);stroke:var(--accent-2)}
@@ -594,6 +595,24 @@ footer a{color:var(--muted);display:inline-block;padding:12px 0}
 
     <article class="feature">
       <div>
+        <h3 style="font-size:30px">Hire Me Office</h3>
+        <p class="what">Paste a job description and four AI agents in a 3D office check it against my resume. You get a score, the proof and an honest gap.</p>
+        <ul>
+          <li>Researcher, analyst, reviewer and writer agents, built with Google ADK</li>
+          <li>Python works out the score and drops any claim my profile can't prove</li>
+          <li>Stopped 47 of 47 attacks from garak, NVIDIA's open-source scanner (tested on Qwen 2.5)</li>
+        </ul>
+        <div class="chips" style="margin-bottom:24px"><span class="chip">Google ADK</span><span class="chip">FastAPI</span><span class="chip">Three.js</span><span class="chip">Docker</span><span class="chip">Cloud Run</span></div>
+        <div class="btns">
+          <a class="btn primary" href="/hire-me/" target="_blank" rel="noopener">Try Hire Me Office<span class="ico" aria-hidden="true"><svg class="a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+          <a class="btn" href="https://hire-me-office-874373569607.asia-southeast1.run.app/demo.mp4" target="_blank" rel="noopener">Watch the demo<span class="ico" aria-hidden="true"><svg class="a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5v14l12-7z"/></svg><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        </div>
+      </div>
+      <video class="office" id="office" src="/hire-me/office.mp4" poster="/hire-me/office.jpg" width="1008" height="748" muted loop playsinline preload="none" aria-label="Four cartoon AI agents working at their desks in a 3D office, then handing over a report that scores 88 out of 100"></video>
+    </article>
+
+    <article class="feature">
+      <div>
         <h3 style="font-size:30px">QueryMind</h3>
         <p class="what">Ask a database a question in plain English. A LangGraph multi-agent pipeline writes the SQL, checks it, waits for your approval, then runs it.</p>
         <ul>
@@ -664,7 +683,7 @@ footer a{color:var(--muted);display:inline-block;padding:12px 0}
       <div><h3>Data analysis</h3><p>Turning raw data into decisions.</p><div class="chips"><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">SQL</span><span class="chip">Excel PivotTables</span><span class="chip">R</span><span class="chip">Regression and GLMs</span><span class="chip">Data cleaning</span><span class="chip">Dashboards</span><span class="chip">Market research</span></div></div>
       <div><h3>Computer vision</h3><p>Seeing people and text in images and video.</p><div class="chips"><span class="chip">MediaPipe</span><span class="chip">OpenCV</span><span class="chip">Pose estimation</span><span class="chip">OCR</span></div></div>
       <div><h3>Deep learning and ML</h3><p>Training and evaluating models.</p><div class="chips"><span class="chip">TensorFlow</span><span class="chip">PyTorch</span><span class="chip">LSTM</span><span class="chip">scikit-learn</span><span class="chip">FinBERT</span></div></div>
-      <div><h3>LLMs and agents</h3><p>Building assistants that act safely.</p><div class="chips"><span class="chip">LangGraph</span><span class="chip">RAG</span><span class="chip">OpenAI API</span><span class="chip">AWS Bedrock</span><span class="chip">Azure AI Foundry</span><span class="chip">MCP</span><span class="chip">n8n</span><span class="chip">Pinecone</span></div></div>
+      <div><h3>LLMs and agents</h3><p>Building assistants that act safely.</p><div class="chips"><span class="chip">LangGraph</span><span class="chip">Google ADK</span><span class="chip">RAG</span><span class="chip">OpenAI API</span><span class="chip">AWS Bedrock</span><span class="chip">Azure AI Foundry</span><span class="chip">MCP</span><span class="chip">n8n</span><span class="chip">Pinecone</span></div></div>
       <div><h3>Backend and tools</h3><p>Shipping it to real users.</p><div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span><span class="chip">Git</span></div></div>
     </div>
   </div>
@@ -699,6 +718,7 @@ footer a{color:var(--muted);display:inline-block;padding:12px 0}
       <div class="sec-head" style="margin-bottom:32px"><h2>Certifications</h2></div>
       <ul class="certs">
         <li class="prog"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>Azure AI Apps and Agents Developer Associate (AI-103), in progress</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>Google: Engineer AI Agents with Agent Development Kit (ADK)</li>
         <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>Advanced RAG with Vector Databases and Retrievers</li>
         <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>AI Agents and Agentic AI with Python and Generative AI</li>
         <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>Computer Vision and Image Processing Essentials</li>
@@ -777,6 +797,10 @@ const vObs = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) { e.target.classList.add('in'); visible.add(e.target); } else visible.delete(e.target);
 }), {threshold:.3});
 document.querySelectorAll('.watch, .cam').forEach(el => vObs.observe(el));
+
+/* the office clip plays only while on screen */
+const office = document.getElementById('office');
+if (!reduce) new IntersectionObserver(([e]) => e.isIntersecting ? office.play().catch(() => {}) : office.pause(), {threshold:.3}).observe(office);
 
 /* journey list highlights map pins */
 document.querySelectorAll('#stops li').forEach(li => {
